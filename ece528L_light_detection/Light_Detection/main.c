@@ -30,7 +30,7 @@
 // Enable DEBUG_ACTIVE to view the output of the printf statements
 #define DEBUG_ACTIVE    1
 
-// Initialize lux threshold. Must be modified based on light intensity
+// Initialize lux threshold. 
 #define LUX_THRESHOLD 5000
 
 // Declare struct for the light sensor
